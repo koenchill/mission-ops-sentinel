@@ -60,3 +60,7 @@ This repo is Azure ready by design. It does not deploy live Azure infrastructure
 ## Architecture
 
 ![MissionOps Sentinel Azure Architecture](docs/architecture/missionops_sentinel_azure_architecture.png)
+## Architecture
+
+![MissionOps Sentinel Azure Architecture](docs/architecture/missionops_sentinel_azure_architecture.png)
+
