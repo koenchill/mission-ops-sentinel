@@ -1,0 +1,10 @@
+{
+  "idle_resources": [
+    {
+      "resource_id": "/subs/1/rg-dev/vm-idle-01",
+      "service": "Virtual Machines",
+      "cost": 310.0
+    }
+  ],
+  "savings": 155.0
+}

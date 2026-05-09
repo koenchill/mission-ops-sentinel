@@ -1,0 +1,17 @@
+{
+  "name": "MissionOps Sentinel Cloud Spend Workbook",
+  "widgets": [
+    "Monthly spend and forecasted spend",
+    "Budget status with thresholds",
+    "Cost by service and environment",
+    "Cost by agent and token usage",
+    "Cost per incident",
+    "Idle resources and Advisor recommendations",
+    "Active anomalies review queue",
+    "Tag compliance percentage",
+    "Spend RCA findings",
+    "Security RCA findings"
+  ],
+  "query_language": "KQL",
+  "azure_ready": true
+}

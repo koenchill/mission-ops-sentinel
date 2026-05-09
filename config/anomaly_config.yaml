@@ -1,0 +1,17 @@
+isolation_forest:
+  contamination: 0.05
+  random_state: 42
+rolling_z_score:
+  window_days: 14
+  threshold: 2.5
+cusum:
+  baseline_days: 30
+  decision_threshold_sigma: 5
+features:
+  version: 1
+  names:
+    - daily_spend_delta
+    - token_spend_ratio
+    - agent_call_frequency
+    - service_concentration
+    - deployment_recency

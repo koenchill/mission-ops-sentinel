@@ -1,0 +1,68 @@
+{
+  "period": "2026-05",
+  "total_spend": 2059.25,
+  "forecasted_month_end": 5148.12,
+  "budget_utilization_pct": 10.3,
+  "anomalies": [
+    {
+      "resource_id": "/subs/1/rg-dev/openai-01",
+      "service": "Azure OpenAI",
+      "date": "2026-05-07",
+      "cost": 980.0,
+      "method": "isolation_forest",
+      "score": 642.2125,
+      "reason": "Detected by isolation_forest using engineered FinOps features."
+    }
+  ],
+  "spend_rca": [
+    {
+      "rca_id": "rca-spend-20260509-001",
+      "anomaly_type": "spend",
+      "detected_at": "2026-05-09T13:06:12.135385Z",
+      "detected_by": "isolation_forest",
+      "severity": "medium",
+      "rca_chain": {
+        "root_cause": "Spend anomaly tied to Azure OpenAI resource /subs/1/rg-dev/openai-01.",
+        "contributing_factors": [
+          "owner=ai-team",
+          "deployment_id=v2",
+          "method=isolation_forest"
+        ],
+        "evidence": [
+          "evidence/finops/cost_anomaly_report.json"
+        ],
+        "deterministic_steps": [
+          "Identified resource IDs with highest spend delta.",
+          "Pulled resource tags for owner, environment, and deployment ID.",
+          "Joined anomaly window to agent trace and case logs when available.",
+          "Checked deployment ID for release correlation."
+        ]
+      },
+      "confidence": "medium",
+      "recommended_action": "Validate owner tag, review deployment activity, and right-size or pause non-essential workload.",
+      "status": "open",
+      "nist_controls_implicated": [
+        "CA-7",
+        "AU-6",
+        "CM-8",
+        "IR-4"
+      ],
+      "evidence_artifacts": [
+        "evidence/finops/cost_anomaly_report.json",
+        "evidence/rca/spend_rca_report.json"
+      ],
+      "model_used": "deterministic",
+      "model_version": "local-v1"
+    }
+  ],
+  "cost_per_case_avg": 82.37,
+  "idle_resources": [
+    {
+      "resource_id": "/subs/1/rg-dev/vm-idle-01",
+      "service": "Virtual Machines",
+      "cost": 310.0
+    }
+  ],
+  "advisor_savings_opportunity": 155.0,
+  "tag_compliance_pct": 100.0
+}

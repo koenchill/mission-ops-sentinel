@@ -1,0 +1,44 @@
+default_provider: azure_openai
+confidence_thresholds:
+  triage: 0.75
+  framework_mapping: 0.80
+  behavior_analytics: 0.70
+  rca: 0.65
+  predictive_risk: 0.72
+agents:
+  intake:
+    tier: small_fast
+    model: gpt-4o-mini
+    version: 2024-07-18
+  triage:
+    tier: small_fast
+    model: gpt-4o-mini
+    version: 2024-07-18
+  framework_mapping:
+    tier: small_fast
+    model: gpt-4o-mini
+    version: 2024-07-18
+  threat_modeling:
+    tier: reasoning
+    model: gpt-4o
+    version: 2024-08-06
+  incident_response:
+    tier: reasoning
+    model: gpt-4o
+    version: 2024-08-06
+  behavior_analytics:
+    tier: small_fast
+    model: gpt-4o-mini
+    version: 2024-07-18
+  predictive_risk:
+    tier: rag_mid
+    model: gpt-4o
+    version: 2024-08-06
+  finops:
+    tier: small_fast
+    model: gpt-4o-mini
+    version: 2024-07-18
+  evidence_reporting:
+    tier: template
+    model: none
+    version: template-v1

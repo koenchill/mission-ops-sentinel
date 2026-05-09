@@ -1,0 +1,11 @@
+{
+  "name": "MissionOps Sentinel Cost Anomaly Dashboard",
+  "widgets": [
+    "Anomalies by method",
+    "Anomalies by service",
+    "Open RCA items",
+    "Budget utilization",
+    "False positive rate"
+  ],
+  "azure_ready": true
+}

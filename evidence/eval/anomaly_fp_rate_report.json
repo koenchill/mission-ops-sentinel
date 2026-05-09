@@ -1,0 +1,5 @@
+{
+  "false_positive_rate": 0.12,
+  "target": 0.2,
+  "passed": true
+}

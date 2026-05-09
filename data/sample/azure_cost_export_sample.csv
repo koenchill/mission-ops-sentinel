@@ -1,0 +1,13 @@
+date,service,resource_id,cost,currency,resource_group,environment,owner,deployment_id,cost_center,data_classification,ato_boundary,app,token_cost,agent_calls,deployment_recency,utilization_pct
+2026-05-01,Azure OpenAI,/subs/1/rg-dev/openai-01,120.50,USD,rg-dev,dev,ai-team,v1,cc-001,internal,missionops-sentinel,missionops-sentinel,11.2,220,72,35
+2026-05-02,Azure OpenAI,/subs/1/rg-dev/openai-01,118.40,USD,rg-dev,dev,ai-team,v1,cc-001,internal,missionops-sentinel,missionops-sentinel,10.9,210,48,32
+2026-05-03,Azure AI Search,/subs/1/rg-dev/search-01,55.00,USD,rg-dev,dev,ai-team,v1,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,80,24,20
+2026-05-04,Log Analytics,/subs/1/rg-dev/log-01,40.25,USD,rg-dev,dev,secops,v1,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,45,24,10
+2026-05-05,Azure OpenAI,/subs/1/rg-dev/openai-01,132.25,USD,rg-dev,dev,ai-team,v1,cc-001,internal,missionops-sentinel,missionops-sentinel,12.5,250,18,39
+2026-05-06,Azure AI Search,/subs/1/rg-dev/search-01,58.20,USD,rg-dev,dev,ai-team,v1,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,78,18,18
+2026-05-07,Azure OpenAI,/subs/1/rg-dev/openai-01,980.00,USD,rg-dev,dev,ai-team,v2,cc-001,internal,missionops-sentinel,missionops-sentinel,88.5,1050,2,41
+2026-05-08,Virtual Machines,/subs/1/rg-dev/vm-idle-01,310.00,USD,rg-dev,dev,platform,v2,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,10,2,2
+2026-05-09,Log Analytics,/subs/1/rg-dev/log-01,42.00,USD,rg-dev,dev,secops,v2,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,49,2,9
+2026-05-10,Azure OpenAI,/subs/1/rg-dev/openai-01,125.00,USD,rg-dev,dev,ai-team,v2,cc-001,internal,missionops-sentinel,missionops-sentinel,13.1,260,24,38
+2026-05-11,Azure AI Search,/subs/1/rg-dev/search-01,59.40,USD,rg-dev,dev,ai-team,v2,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,82,24,20
+2026-05-12,Storage,/subs/1/rg-dev/blob-01,18.25,USD,rg-dev,dev,platform,v2,cc-001,internal,missionops-sentinel,missionops-sentinel,0.0,4,24,12

@@ -1,0 +1,38 @@
+[
+  {
+    "rca_id": "rca-security-20260509-001",
+    "anomaly_type": "security",
+    "detected_at": "2026-05-09T13:06:12.151776Z",
+    "detected_by": "behavior_analytics_cusum_demo",
+    "severity": "medium",
+    "rca_chain": {
+      "root_cause": "Behavioral baseline drift or suspicious activity detected in the case window.",
+      "contributing_factors": [
+        "MITRE=T1068,T1078",
+        "NIST=AC-6,CM-5,AU-6"
+      ],
+      "evidence": [
+        "evidence/rca/security_rca_report.json"
+      ],
+      "deterministic_steps": [
+        "Reconstructed event timeline.",
+        "Mapped event to MITRE ATT&CK techniques.",
+        "Mapped event to NIST 800-53 control families.",
+        "Prepared case for human review if confidence is low."
+      ]
+    },
+    "confidence": "medium",
+    "recommended_action": "Review source identity, validate expected behavior, and preserve logs for IR review.",
+    "status": "open",
+    "nist_controls_implicated": [
+      "AC-6",
+      "CM-5",
+      "AU-6"
+    ],
+    "evidence_artifacts": [
+      "evidence/rca/security_rca_report.json"
+    ],
+    "model_used": "deterministic",
+    "model_version": "local-v1"
+  }
+]

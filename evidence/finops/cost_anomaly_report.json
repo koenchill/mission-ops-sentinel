@@ -1,0 +1,11 @@
+[
+  {
+    "resource_id": "/subs/1/rg-dev/openai-01",
+    "service": "Azure OpenAI",
+    "date": "2026-05-07",
+    "cost": 980.0,
+    "method": "isolation_forest",
+    "score": 642.2125,
+    "reason": "Detected by isolation_forest using engineered FinOps features."
+  }
+]
