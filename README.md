@@ -56,3 +56,4 @@ This repo is Azure ready by design. It does not deploy live Azure infrastructure
 - Prompt injection and insecure output handling controls
 - FinOps monitoring, anomaly detection, and RCA
 - Human review fallback for low confidence results
+- Link - [MissionOps Sentinel Portfolio Draft](docs/architecture/MissionOps%20Sentinel%20Portfolio%20Draftv1.0.docx)
