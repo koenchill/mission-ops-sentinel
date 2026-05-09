@@ -2,7 +2,7 @@
   {
     "rca_id": "rca-spend-20260509-001",
     "anomaly_type": "spend",
-    "detected_at": "2026-05-09T13:06:12.135385Z",
+    "detected_at": "2026-05-09T23:20:51.058146Z",
     "detected_by": "isolation_forest",
     "severity": "medium",
     "rca_chain": {
