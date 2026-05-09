@@ -2,7 +2,7 @@
   {
     "rca_id": "rca-security-20260509-001",
     "anomaly_type": "security",
-    "detected_at": "2026-05-09T23:23:29.411684Z",
+    "detected_at": "2026-05-09T23:49:09.006118Z",
     "detected_by": "behavior_analytics_cusum_demo",
     "severity": "medium",
     "rca_chain": {

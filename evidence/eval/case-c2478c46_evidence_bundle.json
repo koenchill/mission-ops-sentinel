@@ -1,0 +1,16 @@
+{
+  "case_id": "case-c2478c46",
+  "generated_at": "2026-05-09T23:48:24.287924Z",
+  "artifacts": [
+    "evidence/finops/monthly_cost_report.json",
+    "evidence/finops/cost_anomaly_report.json",
+    "evidence/rca/spend_rca_report.json",
+    "evidence/rca/security_rca_report.json"
+  ],
+  "nist_controls": [
+    "AC-6",
+    "CM-5",
+    "AU-6"
+  ],
+  "summary": "Risk score 53.0 with spend signal medium."
+}
