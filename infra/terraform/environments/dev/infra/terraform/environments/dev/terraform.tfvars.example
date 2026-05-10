@@ -1,0 +1,17 @@
+/*
+  MissionOps Sentinel, Dev Example Variables
+
+  Copy this file to terraform.tfvars for local planning.
+
+  Do not commit terraform.tfvars.
+  Do not place secrets in this file.
+*/
+
+location            = "eastus"
+environment         = "dev"
+owner               = "joe-enchill"
+cost_center         = "portfolio"
+data_classification = "internal"
+deployment_id       = "dev-local"
+resource_prefix     = "mos"
+monthly_budget_amount = 250
