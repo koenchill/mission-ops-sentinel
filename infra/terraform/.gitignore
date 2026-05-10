@@ -1,17 +1,44 @@
-## Ignore these files as they are either generated or not relevant to the codebase.
-# Terraform
+# Terraform state files
 *.tfstate
 *.tfstate.*
+
+# Terraform local working directory
 .terraform/
+
+# Terraform plan files
 *.tfplan
+
+# Terraform crash logs
 crash.log
 crash.*.log
-override.tf
-override.tf.json
-*_override.tf
-*_override.tf.json
+
+# Local variable files, do not commit real values
 terraform.tfvars
 terraform.tfvars.json
 *.auto.tfvars
 *.auto.tfvars.json
+
+# Keep example variable files
 !terraform.tfvars.example
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+
+# Environment files
+.env
+.env.*
+
+# Local editor folders
+.vscode/
+.idea/
