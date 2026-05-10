@@ -60,7 +60,30 @@ This repo is Azure ready by design. It does not deploy live Azure infrastructure
 ## Architecture
 
 ![MissionOps Sentinel Azure Architecture](docs/architecture/missionops_sentinel_azure_architecture.png)
-## Architecture
 
-![MissionOps Sentinel Azure Architecture](docs/architecture/missionops_sentinel_azure_architecture.png)
+## Confirm the README looks right on GitHub
 
+- Project overview
+- Architecture diagram
+- Run commands
+- Test status, 10 passed
+- Agent roster
+- FinOps and RCA workflow
+- NIST 800-53 alignment
+
+## Repo description
+
+Production-style Azure multi-agent AI platform for security risk, FinOps monitoring, RCA, RAG evaluation, and ATO evidence generation.
+
+## GitHub topics
+
+- agentic-ai
+- langgraph
+- mcp
+- azure
+- finops
+- nist-800-53
+- security-automation
+- rag
+- ai-governance
+- cloud-security
